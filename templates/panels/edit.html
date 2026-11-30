@@ -1,0 +1,23 @@
+<div class="panel">
+  <h2>Editing</h2>
+  {% if edited_name %}
+    <p class="meta">Latest saved edit: {{ edited_name }}</p>
+  {% elif has_raw %}
+    <p class="meta">No saved edits yet. The raw transcription is shown; saving creates your first edit.</p>
+  {% else %}
+    <p class="meta">Not transcribed yet. Use the Image tab to transcribe the pages.</p>
+  {% endif %}
+  {% if has_raw %}
+  <form method="post" action="{{ url_for('save', entry_id=entry_id) }}">
+    {% include "panels/_state.html" %}
+    <textarea name="text" class="edit-text">{{ text }}</textarea>
+    <button type="submit">Save edited version</button>
+  </form>
+  {% endif %}
+  {% if edited_name %}
+  <form method="post" action="{{ url_for('extract', entry_id=entry_id) }}">
+    {% include "panels/_state.html" %}
+    <button type="submit">Extract fields from latest saved edit</button>
+  </form>
+  {% endif %}
+</div>

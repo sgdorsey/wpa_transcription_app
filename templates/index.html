@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Entries{% endblock %}
+{% block content %}
+<h1>Entries</h1>
+{% if error %}<p class="error">{{ error }}</p>{% endif %}
+
+<h2>Upload pages</h2>
+<form method="post" action="{{ url_for('upload') }}" enctype="multipart/form-data">
+  <p><label>Entry ID <input type="text" name="entry_id" placeholder="e.g. sc_spartanburg_002" required></label></p>
+  <p><label>Page images, in page order <input type="file" name="pages" accept="image/jpeg,image/png,image/webp" multiple required></label></p>
+  <button type="submit">Upload</button>
+</form>
+<p class="meta">Uploading adds pages to an existing entry if the ID is already there. Transcribing is a separate step, started from the entry's Image tab.</p>
+
+<h2>Existing entries</h2>
+{% if entries %}
+<table>
+  <tr><th>Entry</th><th>Pages</th><th>Transcribed</th><th>Edited</th><th>In spreadsheet</th></tr>
+  {% for e in entries %}
+  <tr>
+    <td><a href="{{ url_for('entry', entry_id=e.id) }}">{{ e.id }}</a></td>
+    <td>{{ e.pages }}</td>
+    <td>{{ 'Yes' if e.transcribed else 'No' }}</td>
+    <td>{{ 'Yes' if e.edited else 'No' }}</td>
+    <td>{{ 'Yes' if e.in_sheet else 'No' }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>No entries yet. Upload some pages above.</p>
+{% endif %}
+{% endblock %}

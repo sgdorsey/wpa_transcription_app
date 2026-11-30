@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ entry_id }}</title>
+  <style>
+    body { font-family: Georgia, serif; margin: 1.5rem; color: #222; }
+    .layout { display: flex; gap: 1.5rem; align-items: flex-start; }
+    .pages { flex: 1; max-height: 90vh; overflow-y: auto; }
+    .pages img { width: 100%; margin-bottom: 1rem; border: 1px solid #ccc; }
+    .editor { flex: 1; display: flex; flex-direction: column; }
+    textarea { width: 100%; height: 60vh; font-family: Menlo, Consolas, monospace;
+               font-size: 14px; line-height: 1.5; padding: .75rem; box-sizing: border-box; }
+    .meta { color: #666; font-size: .9rem; margin: .5rem 0; }
+    .saved { color: #2a6; }
+    .error { color: #a22; }
+    button { margin-top: .5rem; padding: .5rem 1rem; font-size: 1rem; align-self: flex-start; }
+    .tagged { white-space: pre-wrap; font-family: Menlo, Consolas, monospace; font-size: 14px;
+              line-height: 1.5; padding: .75rem; border: 1px solid #ccc; margin-bottom: 1.5rem; }
+    .tagged mark { padding: 0 2px; border-radius: 2px; }
+    table { border-collapse: collapse; width: 100%; }
+    td, th { padding: .35rem .6rem; border-bottom: 1px solid #ddd; text-align: left; vertical-align: top; }
+    tr.flag td { background: #fff6e0; }
+    td input[type=text] { width: 100%; box-sizing: border-box; font-size: 14px; padding: .25rem; }
+    .swatch { display: inline-block; width: 12px; height: 12px; margin-right: .4rem; vertical-align: middle; }
+  </style>
+</head>
+<body>
+  <p><a href="{{ url_for('index') }}">&larr; All entries</a></p>
+  <h1>{{ entry_id }}</h1>
+  <p class="meta">Editing: {{ source }}</p>
+  {% if saved %}<p class="saved">Saved a new edited version.</p>{% endif %}
+  {% if added %}<p class="saved">Row added to the spreadsheet.</p>{% endif %}
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+
+  <div class="layout">
+    <div class="pages">
+      {% for page in pages %}
+      <img src="{{ url_for('original', filename=page) }}" alt="{{ page }}">
+      {% endfor %}
+    </div>
+    <div class="editor">
+      <form method="post" action="{{ url_for('save', entry_id=entry_id) }}">
+        <textarea name="text">{{ text }}</textarea>
+        <button type="submit">Save edited version</button>
+      </form>
+      <form method="post" action="{{ url_for('extract', entry_id=entry_id) }}">
+        <button type="submit">Extract fields from latest saved edit</button>
+      </form>
+    </div>
+  </div>
+
+  {% if highlighted is not none %}
+  <h2>Tagged transcription</h2>
+  <p class="meta">Each highlight is the phrase the model used for a column. Colors match the table below.</p>
+  <div class="tagged">{{ highlighted }}</div>
+
+  <h2>Extracted fields</h2>
+  {% if approved %}
+  <p class="saved">In the spreadsheet since {{ approved.approved_utc }}, from {{ approved.based_on_edited }}. To change this row now, edit wpa_transcription_app.csv directly.</p>
+  {% else %}
+  <p class="meta">Review each value and correct it in the box. Shaded rows need a look. Approving adds one row to the spreadsheet, and only this entry's approved values are used.</p>
+  <form method="post" action="{{ url_for('approve', entry_id=entry_id) }}">
+  {% endif %}
+  <table>
+    <tr><th>Column</th><th>Value</th><th>Page</th><th>Confidence</th><th>Source status</th><th>Note</th></tr>
+    {% for col, f in fields.items() %}
+    <tr class="{{ 'flag' if (f.status != 'ok' or f.confidence != 'high') else '' }}">
+      <td><span class="swatch" style="background: {{ colors[col] }}"></span>{{ col }}</td>
+      <td>
+        {% if approved %}
+          {{ approved.row[col] }}
+        {% else %}
+          <input type="text" name="{{ col }}" value="{{ f.display }}">
+        {% endif %}
+      </td>
+      <td>{{ f.page or '' }}</td>
+      <td>{{ f.confidence }}</td>
+      <td>{{ f.status }}</td>
+      <td>{{ f.note or '' }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% if not approved %}
+    <button type="submit">Approve and add row to spreadsheet</button>
+  </form>
+  {% endif %}
+  {% endif %}
+</body>
+</html>

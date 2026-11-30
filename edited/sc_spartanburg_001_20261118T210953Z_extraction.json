@@ -1,0 +1,316 @@
+{
+  "based_on_edited": "sc_spartanburg_001_20261118T210953Z.txt",
+  "model": "gemini-3.5-flash-lite",
+  "fields": {
+    "\ufeffsource_image": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "workers_last_name": {
+      "value": "Taylor",
+      "source_quote": "Jean I. Taylor",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 39,
+      "end": 53,
+      "status": "ok"
+    },
+    "workers_first_name": {
+      "value": "Jean I.",
+      "source_quote": "Jean I. Taylor",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 39,
+      "end": 53,
+      "status": "ok"
+    },
+    "county": {
+      "value": "Spartanburg",
+      "source_quote": "Spartanburg",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 232,
+      "end": 243,
+      "status": "ok"
+    },
+    "city_or_town": {
+      "value": "Whitney Mill Village",
+      "source_quote": "Whitney Mill Village",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 257,
+      "end": 277,
+      "status": "ok"
+    },
+    "name_of_church": {
+      "value": "Whitney",
+      "source_quote": "Whitney",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 257,
+      "end": 264,
+      "status": "ok"
+    },
+    "street_address": {
+      "value": "Main St.",
+      "source_quote": "Main St.",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 319,
+      "end": 327,
+      "status": "ok"
+    },
+    "denomination": {
+      "value": "Methodist Episcopal South",
+      "source_quote": "Methodist Episcopal South",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 344,
+      "end": 369,
+      "status": "ok"
+    },
+    "date_organized": {
+      "value": "1888 or 1889",
+      "source_quote": "1888 or 1889",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 385,
+      "end": 397,
+      "status": "ok"
+    },
+    "date_of_lapse": {
+      "value": "no lapse",
+      "source_quote": "no lapse",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 431,
+      "end": 439,
+      "status": "ok"
+    },
+    "previous_buildings": {
+      "value": "1st. Building of wood erected in 1889, 2nd. and present building erected 1908. First services held in schoolhouse ca. 150 yards south of present bldg.",
+      "source_quote": "1st. Building of wood erected in 1889, 2nd. and present building erected 1908. First services held in schoolhouse ca. 150 yards south of present bldg.",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 480,
+      "end": 630,
+      "status": "ok"
+    },
+    "date_present_building_dedicated_consecrated": {
+      "value": "1910",
+      "source_quote": "1910",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 681,
+      "end": 685,
+      "status": "ok"
+    },
+    "date_rebuilt": {
+      "value": "1908",
+      "source_quote": "1908",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 553,
+      "end": 557,
+      "status": "ok"
+    },
+    "seating_capacity": {
+      "value": "500",
+      "source_quote": "500.",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1005,
+      "end": 1009,
+      "status": "ok"
+    },
+    "building_notes": {
+      "value": "A rectangular brick church, pediment and portico with colonnade with Ionic columns. Square belfry (and bell) on gable. Pointed arched stain glass windows with wood mullions. Pointed arched doors. No inscriptions or special features.",
+      "source_quote": "A rectangular brick church, pediment and portico with colonnade with Ionic columns. Square belfry (and bell) on gable. Pointed arched stain glass windows with wood mullions. Pointed arched doors. No inscriptions or special features.",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 766,
+      "end": 998,
+      "status": "ok"
+    },
+    "first_clergy": {
+      "value": "Rev. E. L. Archer",
+      "source_quote": "Rev. E. L. Archer",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1037,
+      "end": 1054,
+      "status": "ok"
+    },
+    "first_clergy_tenure": {
+      "value": "1889 -",
+      "source_quote": "1889 -",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1062,
+      "end": 1068,
+      "status": "ok"
+    },
+    "first_clergy_education": {
+      "value": "unknown",
+      "source_quote": "unknown.",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1092,
+      "end": 1100,
+      "status": "ok"
+    },
+    "current_clergy": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "current_clergy_tenure_start": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "current_clergy_address": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "current_clergy_education": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "record_condition": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "founding_info": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "property_value": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "charter_membership": {
+      "value": "19",
+      "source_quote": "charter members = 19",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1522,
+      "end": 1542,
+      "status": "ok"
+    },
+    "present_membership": {
+      "value": "176",
+      "source_quote": "Present membership = 176",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1543,
+      "end": 1567,
+      "status": "ok"
+    },
+    "budget": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "mill_connection": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "notes": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "clerk_marks": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    }
+  }
+}

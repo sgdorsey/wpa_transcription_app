@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}{{ entry_id }}{% endblock %}
+{% block content %}
+<p><a href="{{ url_for('index') }}">&larr; All entries</a></p>
+<h1>{{ entry_id }}</h1>
+{% if error %}<p class="error">{{ error }}</p>{% endif %}
+{% if notice %}<p class="notice">{{ notice }}</p>{% endif %}
+
+<div class="view-bar">
+  <nav class="sub-tabs">
+    {% for key, label in panels.items() %}
+    <a href="{{ url_for('entry', entry_id=entry_id, tab=key) }}" class="{{ 'active' if (view != 'split' and tab == key) else '' }}">{{ label }}</a>
+    {% endfor %}
+  </nav>
+  <form method="get" class="split-picker">
+    <label>Left
+      <select name="left">
+        {% for key, label in panels.items() %}<option value="{{ key }}" {% if key == left %}selected{% endif %}>{{ label }}</option>{% endfor %}
+      </select>
+    </label>
+    <label>Right
+      <select name="right">
+        {% for key, label in panels.items() %}<option value="{{ key }}" {% if key == right %}selected{% endif %}>{{ label }}</option>{% endfor %}
+      </select>
+    </label>
+    <input type="hidden" name="view" value="split">
+    <button type="submit">Show side by side</button>
+  </form>
+</div>
+
+{% if view == 'split' %}
+<div class="split-view">
+  <section>{% include "panels/" ~ left ~ ".html" %}</section>
+  <section>{% include "panels/" ~ right ~ ".html" %}</section>
+</div>
+{% else %}
+<section class="single">{% include "panels/" ~ tab ~ ".html" %}</section>
+{% endif %}
+
+<script>
+document.querySelectorAll('.tagged-text').forEach(function (box) {
+  box.addEventListener('mouseup', function () {
+    var sel = window.getSelection();
+    if (!sel || sel.rangeCount === 0 || sel.isCollapsed) return;
+    var range = sel.getRangeAt(0);
+    if (!box.contains(range.commonAncestorContainer)) return;
+    var before = document.createRange();
+    before.selectNodeContents(box);
+    before.setEnd(range.startContainer, range.startOffset);
+    var start = before.toString().length;
+    var phrase = range.toString();
+    var panel = box.closest('.panel');
+    var form = panel.querySelector('.add-tag-form');
+    form.elements.namedItem('start').value = start;
+    form.elements.namedItem('end').value = start + phrase.length;
+    panel.querySelector('.selected-phrase').textContent = phrase;
+  });
+});
+</script>
+{% endblock %}

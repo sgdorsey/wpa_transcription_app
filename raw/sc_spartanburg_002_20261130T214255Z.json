@@ -1,0 +1,13 @@
+{
+  "entry_id": "sc_spartanburg_002",
+  "model": "gemini-3.5-flash-lite",
+  "created_utc": "20261130T214255Z",
+  "pages": [
+    "sc_spartanburg_002-1.jpg",
+    "sc_spartanburg_002-2.jpg",
+    "sc_spartanburg_002-3.jpg",
+    "sc_spartanburg_002-4.jpg",
+    "sc_spartanburg_002-5.jpg"
+  ],
+  "raw_file": "sc_spartanburg_002_20261130T214255Z.txt"
+}

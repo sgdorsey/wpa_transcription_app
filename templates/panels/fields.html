@@ -1,0 +1,32 @@
+<div class="panel">
+  <h2>Extracted fields</h2>
+  {% if approval %}
+    <p class="notice">In the spreadsheet since {{ approval.approved_utc }}, from {{ approval.based_on_edited }}. Changing a value below and saving updates that row.</p>
+  {% endif %}
+  {% if not edited_name %}
+    <p>Save an edited version first.</p>
+  {% else %}
+    <p class="meta">Review each value and correct it in the box. Shaded rows need a look: no tag, or confidence below high. Saving adds this entry's row to the spreadsheet, or updates it.</p>
+    <form method="post" action="{{ url_for('extract', entry_id=entry_id) }}">
+      {% include "panels/_state.html" %}
+      <button type="submit">Extract fields from latest saved edit</button>
+    </form>
+    <form method="post" action="{{ url_for('approve', entry_id=entry_id) }}">
+      {% include "panels/_state.html" %}
+      <table>
+        <tr><th>Column</th><th>Value</th><th>Page</th><th>Confidence</th><th>Tags</th><th>Note</th></tr>
+        {% for r in field_rows %}
+        <tr class="{{ 'flag' if r.flag else '' }}">
+          <td><span class="swatch" style="background: {{ colors[r.column] }}"></span>{{ r.column }}</td>
+          <td><input type="text" name="{{ r.column }}" value="{{ r.value }}" size="28"></td>
+          <td>{{ r.page or '' }}</td>
+          <td>{{ r.confidence }}</td>
+          <td>{{ r.tags }}</td>
+          <td>{{ r.note }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+      <button type="submit">{{ 'Update spreadsheet row' if approval else 'Save final to spreadsheet' }}</button>
+    </form>
+  {% endif %}
+</div>

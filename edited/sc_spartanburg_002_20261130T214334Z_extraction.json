@@ -1,0 +1,306 @@
+{
+  "based_on_edited": "sc_spartanburg_002_20261130T214334Z.txt",
+  "model": "gemini-3.5-flash-lite",
+  "fields": {
+    "workers_last_name": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "workers_first_name": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "county": {
+      "value": "Spartanburg",
+      "source_quote": "Spartanburg",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 162,
+      "end": 173,
+      "status": "ok"
+    },
+    "city_or_town": {
+      "value": "Whitney Mill Village",
+      "source_quote": "Whitney Mill Village",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 187,
+      "end": 207,
+      "status": "ok"
+    },
+    "name_of_church": {
+      "value": "Community Church, Whitney Baptist",
+      "source_quote": "Community Church, Whitney Baptist",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 226,
+      "end": 259,
+      "status": "ok"
+    },
+    "street_address": {
+      "value": "Main St.",
+      "source_quote": "Main St.",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 275,
+      "end": 283,
+      "status": "ok"
+    },
+    "denomination": {
+      "value": "Southern Baptist Convention",
+      "source_quote": "Southern Baptist Convention",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 300,
+      "end": 327,
+      "status": "ok"
+    },
+    "date_organized": {
+      "value": "1889",
+      "source_quote": "1889",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 343,
+      "end": 347,
+      "status": "ok"
+    },
+    "date_of_lapse": {
+      "value": "No lapse",
+      "source_quote": "No lapse",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 412,
+      "end": 420,
+      "status": "ok"
+    },
+    "previous_buildings": {
+      "value": "1st building of wood erected in 1889. 2nd and present building erected 1908. First service held in school house ca. 150 yards south of present church.",
+      "source_quote": "1st building of wood erected\nin 1889. 2nd and present building erected 1908. First service\nheld in school house ca. 150 yards south of present church.",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 461,
+      "end": 611,
+      "status": "ok"
+    },
+    "date_present_building_dedicated_consecrated": {
+      "value": "1910",
+      "source_quote": "1910",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 662,
+      "end": 666,
+      "status": "ok"
+    },
+    "date_rebuilt": {
+      "value": "1908",
+      "source_quote": "1908",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 532,
+      "end": 536,
+      "status": "ok"
+    },
+    "seating_capacity": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "building_notes": {
+      "value": "A rectangular brick Church pediment and portico with colonnade with Ionic columns. Square belfry (and bell) on gable. Pointed arched stain glass windows with wood mullins. Pointed arched doors. No inscriptions or special features.",
+      "source_quote": "A rectangular brick\nChurch pediment and portico with colonnade with Ionic\ncolumns. Square belfry (and bell) on gable. Pointed arched stain glass\nwindows with wood mullins. Pointed arched doors. No inscriptions or\nspecial features.",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 747,
+      "end": 977,
+      "status": "ok"
+    },
+    "first_clergy": {
+      "value": "Rev. C. C. Coggins",
+      "source_quote": "Rev. C. C. Coggins",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1005,
+      "end": 1023,
+      "status": "ok"
+    },
+    "first_clergy_tenure": {
+      "value": "1889-1890",
+      "source_quote": "1889-1890",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1031,
+      "end": 1040,
+      "status": "ok"
+    },
+    "first_clergy_education": {
+      "value": "Unknown",
+      "source_quote": "Unknown",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1064,
+      "end": 1071,
+      "status": "ok"
+    },
+    "current_clergy": {
+      "value": "Rev. A.P. Jones",
+      "source_quote": "Rev. A.P. Jones",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 348,
+      "end": 363,
+      "status": "ok"
+    },
+    "current_clergy_tenure_start": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "current_clergy_address": {
+      "value": "Whitney, S.C.",
+      "source_quote": "Whitney, S.C.",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 365,
+      "end": 378,
+      "status": "ok"
+    },
+    "current_clergy_education": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "record_condition": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "founding_info": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "property_value": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "charter_membership": {
+      "value": "Ca. 30",
+      "source_quote": "Ca. 30",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1373,
+      "end": 1379,
+      "status": "ok"
+    },
+    "present_membership": {
+      "value": "158",
+      "source_quote": "158",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1401,
+      "end": 1404,
+      "status": "ok"
+    },
+    "budget": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "mill_connection": {
+      "value": "Whitney Mill Village",
+      "source_quote": "Whitney Mill Village",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 187,
+      "end": 207,
+      "status": "ok"
+    },
+    "notes": {
+      "value": "I have contacted all officials of the church and no-one knows what became of missing books.",
+      "source_quote": "I have contacted all officials of the church and no-one\nknows what became of missing books.",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1432,
+      "end": 1523,
+      "status": "ok"
+    },
+    "clerk_marks": {
+      "value": "JT",
+      "source_quote": "JT",
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": 1524,
+      "end": 1526,
+      "status": "ok"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+<div class="panel">
+  <h2>Tagged transcription</h2>
+  {% if not edited_name %}
+    <p>Save an edited version first. Tags attach to saved edits.</p>
+  {% else %}
+    <p class="meta">Highlights show the phrase behind each column. To add a tag, select text below and choose a column. To remove a tag, use the table.</p>
+    <div class="tagged-text">{{ highlighted }}</div>
+
+    <h3>Add a tag</h3>
+    <form method="post" action="{{ url_for('add_tag', entry_id=entry_id) }}" class="add-tag-form">
+      {% include "panels/_state.html" %}
+      <input type="hidden" name="start" value="">
+      <input type="hidden" name="end" value="">
+      <p>Selected: <strong class="selected-phrase"></strong></p>
+      <p>
+        <label>Column
+          <select name="column">
+            {% for c in columns %}<option value="{{ c }}">{{ c }}</option>{% endfor %}
+          </select>
+        </label>
+        <label>or type the exact phrase <input type="text" name="phrase"></label>
+      </p>
+      <button type="submit">Add tag</button>
+    </form>
+
+    <h3>Current tags</h3>
+    {% if tags %}
+    <table>
+      <tr><th>Column</th><th>Phrase</th><th>Page</th><th>Origin</th><th></th></tr>
+      {% for t in tags %}
+      <tr class="{{ 'flag' if t.missing else '' }}">
+        <td><span class="swatch" style="background: {{ colors[t.column] }}"></span>{{ t.column }}</td>
+        <td>{{ t.text }}{% if t.missing %} <em>(phrase no longer in the text)</em>{% endif %}</td>
+        <td>{{ t.page or '' }}</td>
+        <td>{{ t.origin }}</td>
+        <td>
+          <form method="post" action="{{ url_for('remove_tag', entry_id=entry_id, tag_id=t.id) }}">
+            {% include "panels/_state.html" %}
+            <button type="submit">Remove</button>
+          </form>
+        </td>
+      </tr>
+      {% endfor %}
+    </table>
+    {% else %}
+    <p>No tags yet. Extract fields, or add one above.</p>
+    {% endif %}
+  {% endif %}
+</div>

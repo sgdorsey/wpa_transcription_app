@@ -1,0 +1,193 @@
+{
+  "tags": [
+    {
+      "id": "57f511d6",
+      "column": "county",
+      "start": 162,
+      "end": 173,
+      "text": "Spartanburg",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "52b7f350",
+      "column": "city_or_town",
+      "start": 187,
+      "end": 207,
+      "text": "Whitney Mill Village",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "b3a61a29",
+      "column": "name_of_church",
+      "start": 226,
+      "end": 259,
+      "text": "Community Church, Whitney Baptist",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "b04d5100",
+      "column": "street_address",
+      "start": 275,
+      "end": 283,
+      "text": "Main St.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "33441a47",
+      "column": "denomination",
+      "start": 300,
+      "end": 327,
+      "text": "Southern Baptist Convention",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "3da47281",
+      "column": "date_organized",
+      "start": 343,
+      "end": 347,
+      "text": "1889",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "9ca683f5",
+      "column": "date_of_lapse",
+      "start": 412,
+      "end": 420,
+      "text": "No lapse",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "a737ddca",
+      "column": "previous_buildings",
+      "start": 461,
+      "end": 611,
+      "text": "1st building of wood erected\nin 1889. 2nd and present building erected 1908. First service\nheld in school house ca. 150 yards south of present church.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "1b9d139b",
+      "column": "date_present_building_dedicated_consecrated",
+      "start": 662,
+      "end": 666,
+      "text": "1910",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "cd57b90d",
+      "column": "date_rebuilt",
+      "start": 532,
+      "end": 536,
+      "text": "1908",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "2b206b0c",
+      "column": "building_notes",
+      "start": 747,
+      "end": 977,
+      "text": "A rectangular brick\nChurch pediment and portico with colonnade with Ionic\ncolumns. Square belfry (and bell) on gable. Pointed arched stain glass\nwindows with wood mullins. Pointed arched doors. No inscriptions or\nspecial features.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "9a87af34",
+      "column": "first_clergy",
+      "start": 1005,
+      "end": 1023,
+      "text": "Rev. C. C. Coggins",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "84ec4067",
+      "column": "first_clergy_tenure",
+      "start": 1031,
+      "end": 1040,
+      "text": "1889-1890",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "87974bd6",
+      "column": "first_clergy_education",
+      "start": 1064,
+      "end": 1071,
+      "text": "Unknown",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "75726313",
+      "column": "current_clergy",
+      "start": 348,
+      "end": 363,
+      "text": "Rev. A.P. Jones",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "b3d0cbfb",
+      "column": "current_clergy_address",
+      "start": 365,
+      "end": 378,
+      "text": "Whitney, S.C.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "79010fd3",
+      "column": "charter_membership",
+      "start": 1373,
+      "end": 1379,
+      "text": "Ca. 30",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "86de80a6",
+      "column": "present_membership",
+      "start": 1401,
+      "end": 1404,
+      "text": "158",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "3474da2c",
+      "column": "mill_connection",
+      "start": 187,
+      "end": 207,
+      "text": "Whitney Mill Village",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "0907692b",
+      "column": "notes",
+      "start": 1432,
+      "end": 1523,
+      "text": "I have contacted all officials of the church and no-one\nknows what became of missing books.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "af83c2ec",
+      "column": "clerk_marks",
+      "start": 1524,
+      "end": 1526,
+      "text": "JT",
+      "origin": "model",
+      "missing": false
+    }
+  ]
+}

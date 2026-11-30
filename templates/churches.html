@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Churches{% endblock %}
+{% block content %}
+<h1>Churches</h1>
+<p class="meta">Every row in wpa_transcription_app.csv. Scroll sideways to see all columns. Entry IDs link to their entry.</p>
+{% if rows %}
+<div style="overflow-x: auto;">
+<table>
+  <tr>{% for h in headers %}<th>{{ h }}</th>{% endfor %}</tr>
+  {% for row in rows %}
+  <tr>
+    {% for h in headers %}
+    <td>
+      {% if h == 'source_image' and row[h] in known_entries %}
+        <a href="{{ url_for('entry', entry_id=row[h]) }}">{{ row[h] }}</a>
+      {% else %}
+        {{ row[h] }}
+      {% endif %}
+    </td>
+    {% endfor %}
+  </tr>
+  {% endfor %}
+</table>
+</div>
+{% else %}
+<p>No church rows yet. Approve an entry to add its row.</p>
+{% endif %}
+{% endblock %}

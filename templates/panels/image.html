@@ -1,0 +1,18 @@
+<div class="panel">
+  <h2>Image</h2>
+  {% if pages %}
+    {% for page in pages %}
+      <p class="meta">{{ page }}</p>
+      <img src="{{ url_for('original', filename=page) }}" alt="{{ page }}" style="width: 100%; border: 1px solid #ccc; margin-bottom: 1rem;">
+    {% endfor %}
+  {% else %}
+    <p>No page images yet. Upload them from the Entries tab.</p>
+  {% endif %}
+  {% if pages %}
+  <form method="post" action="{{ url_for('transcribe', entry_id=entry_id) }}">
+    {% include "panels/_state.html" %}
+    <button type="submit">{{ 'Transcribe again with Gemini' if has_raw else 'Transcribe with Gemini' }}</button>
+  </form>
+  <p class="meta">Transcribing never replaces your saved edits.</p>
+  {% endif %}
+</div>
