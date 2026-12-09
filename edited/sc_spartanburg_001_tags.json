@@ -1,0 +1,310 @@
+{
+  "tags": [
+    {
+      "id": "3291bf32",
+      "column": "workers_last_name",
+      "start": 63,
+      "end": 77,
+      "text": "Jean T. Taylor",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "02fe4d6e",
+      "column": "workers_first_name",
+      "start": 63,
+      "end": 77,
+      "text": "Jean T. Taylor",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "b9b0da08",
+      "column": "county",
+      "start": 292,
+      "end": 303,
+      "text": "Spartanburg",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "a16e2991",
+      "column": "city_or_town",
+      "start": 317,
+      "end": 337,
+      "text": "Whitney Mill Village",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "f78361da",
+      "column": "name_of_church",
+      "start": 2433,
+      "end": 2457,
+      "text": "Whitney Community Church",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "b0b7e62c",
+      "column": "street_address",
+      "start": 396,
+      "end": 404,
+      "text": "Main St.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "f69881da",
+      "column": "denomination",
+      "start": 421,
+      "end": 446,
+      "text": "Methodist Episcopal South",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "aab948df",
+      "column": "date_organized",
+      "start": 462,
+      "end": 474,
+      "text": "1888 or 1889",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "af39f9be",
+      "column": "date_of_lapse",
+      "start": 542,
+      "end": 550,
+      "text": "no lapse",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "4c3b838d",
+      "column": "previous_buildings",
+      "start": 591,
+      "end": 740,
+      "text": "1st. Building of wood erected in\n1889, 2nd and present building erected 1908. First services\nheld in schoolhouse ca. 150 yards south of present bldg.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "2c684528",
+      "column": "date_present_building_dedicated_consecrated",
+      "start": 793,
+      "end": 797,
+      "text": "1910",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "0141c0db",
+      "column": "date_rebuilt",
+      "start": 798,
+      "end": 810,
+      "text": "Rebuilt 1908",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "b2aee115",
+      "column": "seating_capacity",
+      "start": 1145,
+      "end": 1155,
+      "text": "Seats 500.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "2c135167",
+      "column": "building_notes",
+      "start": 878,
+      "end": 1107,
+      "text": "A rectangular brick church\n[inserted: See sup. + suggestions]\npediment and portice with colonnade with Ionic columns.\nSquare belfry (and bell) on gable. Pointed arched stain glass\nwindows with wood mullions. Pointed arched doors.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "1e139e40",
+      "column": "first_clergy",
+      "start": 1211,
+      "end": 1228,
+      "text": "Rev. E. L. Archer",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "4d9da95f",
+      "column": "first_clergy_tenure",
+      "start": 1236,
+      "end": 1241,
+      "text": "1889-",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "aeb288b4",
+      "column": "first_clergy_education",
+      "start": 1265,
+      "end": 1273,
+      "text": "unknown.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "c8a87432",
+      "column": "current_clergy",
+      "start": 475,
+      "end": 493,
+      "text": "Rev. J. D. Kilgore",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "89b3c2a7",
+      "column": "current_clergy_address",
+      "start": 495,
+      "end": 508,
+      "text": "Whitney, S.C.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "fad02187",
+      "column": "record_condition",
+      "start": 2946,
+      "end": 2954,
+      "text": "Good (X)",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "7236fa67",
+      "column": "founding_info",
+      "start": 3448,
+      "end": 3586,
+      "text": "Organized 1888 by residents of the mill village that had come into\nexistence at the building of the Whitney Manufacturing Company's plant.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "ed3a0132",
+      "column": "property_value",
+      "start": 2773,
+      "end": 2789,
+      "text": "Value $35,000.00",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "3c01d4f6",
+      "column": "charter_membership",
+      "start": 1686,
+      "end": 1706,
+      "text": "charter members = 19",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "8dd1f720",
+      "column": "notes",
+      "start": 3076,
+      "end": 3224,
+      "text": "This is\na union church used by Baptists on alternating Sundays.\nThe methodist and Baptist now have separate Sunday\nSchools, was union until ca 1923.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "9a6c121e",
+      "column": "clerk_marks",
+      "start": 741,
+      "end": 742,
+      "text": "X",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "0eb42bad",
+      "column": "building_notes",
+      "start": 1107,
+      "end": 1123,
+      "text": " No inscriptions",
+      "origin": "manual",
+      "missing": false
+    },
+    {
+      "id": "e34d7c01",
+      "column": "present_membership",
+      "start": 1707,
+      "end": 1731,
+      "text": "Present membership = 176",
+      "origin": "manual",
+      "missing": false
+    },
+    {
+      "id": "a1d35126",
+      "column": "mill_connection",
+      "start": 3225,
+      "end": 3304,
+      "text": "The church lot and\nbuilding donated by Whitney Mfg. Co. also the two parsonages",
+      "origin": "manual",
+      "missing": false
+    },
+    {
+      "id": "8849f67d",
+      "column": "mill_connection",
+      "start": 2791,
+      "end": 2830,
+      "text": "Parsonage furnished by Whitney\nMfg. Co.",
+      "origin": "manual",
+      "missing": false
+    },
+    {
+      "id": "2a5c35ad",
+      "column": "founding_info",
+      "start": 3587,
+      "end": 3738,
+      "text": "The first settled clergyman was the Rev. E.L. Archer, 1889. Services at\nfirst were held in a schoolhouse, about 150 yds. North of the present building.",
+      "origin": "manual",
+      "missing": false
+    },
+    {
+      "id": "f1b6c6e5",
+      "column": "mill_connection",
+      "start": 7275,
+      "end": 7541,
+      "text": "About 1908 Mr. John B. Cleveland, then President of the Mill, co-operated\nwith the members of the Baptist, Presbyterian and Methodist Churches in the\nerection of the present building used for church purposes, the mill bearing\nby far the greater cost of the building.",
+      "origin": "manual",
+      "missing": false
+    },
+    {
+      "id": "f0846d55",
+      "column": "mill_connection",
+      "start": 8061,
+      "end": 8294,
+      "text": "The out-\nside of the building has been repaired and painted through courtesy of the\nWhitney Manufacturing Company. The same arrangement has taken care of the\nparsonages-the churches taking care of the interior and the Mill the outsid",
+      "origin": "manual",
+      "missing": false
+    },
+    {
+      "id": "c3d08ab7",
+      "column": "building_notes",
+      "start": 2753,
+      "end": 2772,
+      "text": "Size Church 50 X 65",
+      "origin": "manual",
+      "missing": false
+    },
+    {
+      "id": "6620b2db",
+      "column": "building_notes",
+      "start": 2831,
+      "end": 2862,
+      "text": "No cemetery. Size lot 100 X 150",
+      "origin": "manual",
+      "missing": false
+    }
+  ]
+}

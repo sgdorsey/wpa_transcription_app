@@ -3,6 +3,9 @@
 {% block content %}
 <h1>Churches</h1>
 <p class="meta">Every row in wpa_transcription_app.csv. Scroll sideways to see all columns. Entry IDs link to their entry.</p>
+<form method="get" action="{{ url_for('download_churches') }}">
+  <button type="submit">Download spreadsheet (CSV)</button>
+</form>
 {% if rows %}
 <div style="overflow-x: auto;">
 <table>

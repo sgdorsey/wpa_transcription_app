@@ -3,6 +3,7 @@
 {% block content %}
 <h1>Entries</h1>
 {% if error %}<p class="error">{{ error }}</p>{% endif %}
+{% if notice %}<p class="notice">{{ notice }}</p>{% endif %}
 
 <h2>Upload pages</h2>
 <form method="post" action="{{ url_for('upload') }}" enctype="multipart/form-data">
@@ -15,7 +16,7 @@
 <h2>Existing entries</h2>
 {% if entries %}
 <table>
-  <tr><th>Entry</th><th>Pages</th><th>Transcribed</th><th>Edited</th><th>In spreadsheet</th></tr>
+  <tr><th>Entry</th><th>Pages</th><th>Transcribed</th><th>Edited</th><th>In spreadsheet</th><th></th></tr>
   {% for e in entries %}
   <tr>
     <td><a href="{{ url_for('entry', entry_id=e.id) }}">{{ e.id }}</a></td>
@@ -23,6 +24,12 @@
     <td>{{ 'Yes' if e.transcribed else 'No' }}</td>
     <td>{{ 'Yes' if e.edited else 'No' }}</td>
     <td>{{ 'Yes' if e.in_sheet else 'No' }}</td>
+    <td>
+      <form method="post" action="{{ url_for('delete_entry', entry_id=e.id) }}"
+            onsubmit="return confirm('Remove {{ e.id }} from the app? Its files are moved to the deleted folder, not erased. Its spreadsheet row stays.');">
+        <button type="submit">Delete</button>
+      </form>
+    </td>
   </tr>
   {% endfor %}
 </table>

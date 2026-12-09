@@ -5,6 +5,7 @@ Each entry has Image, Editing, Tagged transcription and Extracted fields tabs,
 and any two of them can be shown side by side.
 """
 import re
+import shutil
 from pathlib import Path
 
 from flask import Flask, abort, redirect, render_template, request, send_from_directory, url_for
@@ -13,6 +14,8 @@ from markupsafe import Markup, escape
 from extractor import MODEL_NAME, extract_fields, locate_sources
 from spreadsheet import church_rows, extract_columns, upsert_row
 from storage import (
+    BASE_DIR,
+    CSV_PATH,
     EDITED_DIR,
     ENTRY_ID,
     IMAGE_EXTENSIONS,
@@ -46,6 +49,9 @@ NOTICES = {
 }
 
 app = Flask(__name__)
+
+# Deleted entries are moved here, never erased, so a mistake can be undone by moving the files back.
+DELETED_DIR = BASE_DIR / "deleted"
 
 
 # ---------- helpers ----------
@@ -187,6 +193,7 @@ def index():
         active_top="entries",
         entries=summaries,
         error=request.args.get("error"),
+        notice=request.args.get("notice"),
     )
 
 
@@ -210,6 +217,37 @@ def upload():
         f.save(ORIGINALS_DIR / f"{entry_id}-{next_page}{suffix}")
         next_page += 1
     return redirect(url_for("entry", entry_id=entry_id, tab="image"))
+
+
+def _entry_files(entry_id):
+    """Every file that belongs to one entry: page images, raw and edited text, tags, extractions, approvals."""
+    page_file = re.compile(rf"^{re.escape(entry_id)}-\d+\.(jpe?g|png|webp)$", re.IGNORECASE)
+    stamped_file = re.compile(rf"^{re.escape(entry_id)}_(\d{{8}}T\d{{6}}Z|tags\.json)")
+    found = []
+    if ORIGINALS_DIR.exists():
+        found += [f for f in ORIGINALS_DIR.iterdir() if f.is_file() and page_file.match(f.name)]
+    for folder in (RAW_DIR, EDITED_DIR):
+        if folder.exists():
+            found += [f for f in folder.iterdir() if f.is_file() and stamped_file.match(f.name)]
+    return found
+
+
+@app.route("/entry/<entry_id>/delete", methods=["POST"])
+def delete_entry(entry_id):
+    """Move an entry's files into a new folder under deleted/. The spreadsheet row is left alone."""
+    if not _known_entry(entry_id):
+        abort(404)
+    target = DELETED_DIR / f"{entry_id}_{new_timestamp()}"
+    target.mkdir(parents=True, exist_ok=True)
+    for f in _entry_files(entry_id):
+        shutil.move(str(f), str(target / f.name))
+    return redirect(url_for("index", notice=f"Moved {entry_id} to the deleted folder."))
+
+
+@app.route("/churches/download")
+def download_churches():
+    """The whole spreadsheet as a CSV file, exactly as it is saved on disk."""
+    return send_from_directory(BASE_DIR, CSV_PATH.name, as_attachment=True, download_name=CSV_PATH.name)
 
 
 @app.route("/churches")

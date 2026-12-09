@@ -1,0 +1,306 @@
+{
+  "based_on_edited": "sc_spartanburg_001_20261209T124306Z.txt",
+  "model": "gemini-3.5-flash-lite",
+  "fields": {
+    "workers_last_name": {
+      "value": "Taylor",
+      "source_quote": "Jean T. Taylor",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 63,
+      "end": 77,
+      "status": "ok"
+    },
+    "workers_first_name": {
+      "value": "Jean T.",
+      "source_quote": "Jean T. Taylor",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 63,
+      "end": 77,
+      "status": "ok"
+    },
+    "county": {
+      "value": "Spartanburg",
+      "source_quote": "Spartanburg",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 292,
+      "end": 303,
+      "status": "ok"
+    },
+    "city_or_town": {
+      "value": "Whitney Mill Village",
+      "source_quote": "Whitney Mill Village",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 317,
+      "end": 337,
+      "status": "ok"
+    },
+    "name_of_church": {
+      "value": "Whitney Community Church",
+      "source_quote": "Whitney Community Church",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 2433,
+      "end": 2457,
+      "status": "ok"
+    },
+    "street_address": {
+      "value": "Main St.",
+      "source_quote": "Main St.",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 396,
+      "end": 404,
+      "status": "ok"
+    },
+    "denomination": {
+      "value": "Methodist Episcopal South",
+      "source_quote": "Methodist Episcopal South",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 421,
+      "end": 446,
+      "status": "ok"
+    },
+    "date_organized": {
+      "value": "1888 or 1889",
+      "source_quote": "1888 or 1889",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 462,
+      "end": 474,
+      "status": "ok"
+    },
+    "date_of_lapse": {
+      "value": "no lapse",
+      "source_quote": "no lapse",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 542,
+      "end": 550,
+      "status": "ok"
+    },
+    "previous_buildings": {
+      "value": "1st. Building of wood erected in 1889. First services held in schoolhouse ca. 150 yards south of present bldg.",
+      "source_quote": "1st. Building of wood erected in\n1889, 2nd and present building erected 1908. First services\nheld in schoolhouse ca. 150 yards south of present bldg.",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 591,
+      "end": 740,
+      "status": "ok"
+    },
+    "date_present_building_dedicated_consecrated": {
+      "value": "1910",
+      "source_quote": "1910",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 793,
+      "end": 797,
+      "status": "ok"
+    },
+    "date_rebuilt": {
+      "value": "1908",
+      "source_quote": "Rebuilt 1908",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 798,
+      "end": 810,
+      "status": "ok"
+    },
+    "seating_capacity": {
+      "value": "500",
+      "source_quote": "Seats 500.",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 1145,
+      "end": 1155,
+      "status": "ok"
+    },
+    "building_notes": {
+      "value": "A rectangular brick church pediment and portice with colonnade with Ionic columns. Square belfry (and bell) on gable. Pointed arched stain glass windows with wood mullions. Pointed arched doors.",
+      "source_quote": "A rectangular brick church\n[inserted: See sup. + suggestions]\npediment and portice with colonnade with Ionic columns.\nSquare belfry (and bell) on gable. Pointed arched stain glass\nwindows with wood mullions. Pointed arched doors.",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 878,
+      "end": 1107,
+      "status": "ok"
+    },
+    "first_clergy": {
+      "value": "Rev. E. L. Archer",
+      "source_quote": "Rev. E. L. Archer",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 1211,
+      "end": 1228,
+      "status": "ok"
+    },
+    "first_clergy_tenure": {
+      "value": "1889-",
+      "source_quote": "1889-",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 1236,
+      "end": 1241,
+      "status": "ok"
+    },
+    "first_clergy_education": {
+      "value": "unknown",
+      "source_quote": "unknown.",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 1265,
+      "end": 1273,
+      "status": "ok"
+    },
+    "current_clergy": {
+      "value": "Rev. J. D. Kilgore",
+      "source_quote": "Rev. J. D. Kilgore",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 475,
+      "end": 493,
+      "status": "ok"
+    },
+    "current_clergy_tenure_start": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "current_clergy_address": {
+      "value": "Whitney, S.C.",
+      "source_quote": "Whitney, S.C.",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 495,
+      "end": 508,
+      "status": "ok"
+    },
+    "current_clergy_education": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "record_condition": {
+      "value": "Good",
+      "source_quote": "Good (X)",
+      "page": "2",
+      "confidence": "high",
+      "note": "",
+      "start": 2946,
+      "end": 2954,
+      "status": "ok"
+    },
+    "founding_info": {
+      "value": "Organized 1888 by residents of the mill village that had come into existence at the building of the Whitney Manufacturing Company's plant.",
+      "source_quote": "Organized 1888 by residents of the mill village that had come into\nexistence at the building of the Whitney Manufacturing Company's plant.",
+      "page": "3",
+      "confidence": "high",
+      "note": "",
+      "start": 3448,
+      "end": 3586,
+      "status": "ok"
+    },
+    "property_value": {
+      "value": "$35,000.00",
+      "source_quote": "Value $35,000.00",
+      "page": "2",
+      "confidence": "high",
+      "note": "",
+      "start": 2773,
+      "end": 2789,
+      "status": "ok"
+    },
+    "charter_membership": {
+      "value": "19",
+      "source_quote": "charter members = 19",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 1686,
+      "end": 1706,
+      "status": "ok"
+    },
+    "present_membership": {
+      "value": "176",
+      "source_quote": "present membership = 176",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "quote_not_found"
+    },
+    "budget": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "mill_connection": {
+      "value": "Parsonage furnished by Whitney Mfg. Co. The church lot and building donated by Whitney Mfg. Co. also the two parsonages",
+      "source_quote": "Parsonage furnished by Whitney\nMfg. Co. No cemetery. Size lot 100 X 150. present membership 176.\n... The church lot and\nbuilding donated by Whitney Mfg. Co. also the two parsonages",
+      "page": "2",
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "quote_not_found"
+    },
+    "notes": {
+      "value": "This is a union church used by Baptists on alternating Sundays. The methodist and Baptist now have separate Sunday Schools, was union until ca 1923.",
+      "source_quote": "This is\na union church used by Baptists on alternating Sundays.\nThe methodist and Baptist now have separate Sunday\nSchools, was union until ca 1923.",
+      "page": "2",
+      "confidence": "high",
+      "note": "",
+      "start": 3076,
+      "end": 3224,
+      "status": "ok"
+    },
+    "clerk_marks": {
+      "value": "X",
+      "source_quote": "X",
+      "page": "1",
+      "confidence": "high",
+      "note": "",
+      "start": 741,
+      "end": 742,
+      "status": "ok"
+    }
+  }
+}

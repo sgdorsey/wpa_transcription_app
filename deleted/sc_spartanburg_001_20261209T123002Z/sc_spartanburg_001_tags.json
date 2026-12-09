@@ -1,0 +1,175 @@
+{
+  "tags": [
+    {
+      "id": "72dffa63",
+      "column": "workers_last_name",
+      "start": 39,
+      "end": 53,
+      "text": "Jean I. Taylor",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "02de410c",
+      "column": "workers_first_name",
+      "start": 39,
+      "end": 53,
+      "text": "Jean I. Taylor",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "4c206018",
+      "column": "county",
+      "start": 232,
+      "end": 243,
+      "text": "Spartanburg",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "84fb75a7",
+      "column": "city_or_town",
+      "start": 257,
+      "end": 277,
+      "text": "Whitney Mill Village",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "4eb1b402",
+      "column": "name_of_church",
+      "start": 257,
+      "end": 264,
+      "text": "Whitney",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "9bf16ec4",
+      "column": "street_address",
+      "start": 319,
+      "end": 327,
+      "text": "Main St.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "c02c4914",
+      "column": "denomination",
+      "start": 344,
+      "end": 369,
+      "text": "Methodist Episcopal South",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "f9a55ea7",
+      "column": "date_organized",
+      "start": 385,
+      "end": 397,
+      "text": "1888 or 1889",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "d93e02f2",
+      "column": "date_of_lapse",
+      "start": 431,
+      "end": 439,
+      "text": "no lapse",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "8ef3346a",
+      "column": "previous_buildings",
+      "start": 480,
+      "end": 630,
+      "text": "1st. Building of wood erected in 1889, 2nd. and present building erected 1908. First services held in schoolhouse ca. 150 yards south of present bldg.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "b247a14e",
+      "column": "date_present_building_dedicated_consecrated",
+      "start": 681,
+      "end": 685,
+      "text": "1910",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "ca8d9bd2",
+      "column": "date_rebuilt",
+      "start": 553,
+      "end": 557,
+      "text": "1908",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "d53bd874",
+      "column": "seating_capacity",
+      "start": 1005,
+      "end": 1009,
+      "text": "500.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "13d6701b",
+      "column": "building_notes",
+      "start": 766,
+      "end": 998,
+      "text": "A rectangular brick church, pediment and portico with colonnade with Ionic columns. Square belfry (and bell) on gable. Pointed arched stain glass windows with wood mullions. Pointed arched doors. No inscriptions or special features.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "db60570b",
+      "column": "first_clergy",
+      "start": 1037,
+      "end": 1054,
+      "text": "Rev. E. L. Archer",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "76a3d783",
+      "column": "first_clergy_tenure",
+      "start": 1062,
+      "end": 1068,
+      "text": "1889 -",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "8463fd51",
+      "column": "first_clergy_education",
+      "start": 1092,
+      "end": 1100,
+      "text": "unknown.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "4f618606",
+      "column": "charter_membership",
+      "start": 1522,
+      "end": 1542,
+      "text": "charter members = 19",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "c143403d",
+      "column": "present_membership",
+      "start": 1543,
+      "end": 1567,
+      "text": "Present membership = 176",
+      "origin": "model",
+      "missing": false
+    }
+  ]
+}

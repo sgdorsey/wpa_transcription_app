@@ -1,0 +1,211 @@
+{
+  "entry_id": "sc_spartanburg_001",
+  "approved_utc": "20261209T125314Z",
+  "based_on_edited": "sc_spartanburg_001_20261209T124306Z.txt",
+  "spreadsheet_backup": "wpa_transcription_app_20261209T125314Z.csv",
+  "tags": [
+    {
+      "column": "workers_last_name",
+      "text": "Jean T. Taylor",
+      "page": 1
+    },
+    {
+      "column": "workers_first_name",
+      "text": "Jean T. Taylor",
+      "page": 1
+    },
+    {
+      "column": "county",
+      "text": "Spartanburg",
+      "page": 1
+    },
+    {
+      "column": "city_or_town",
+      "text": "Whitney Mill Village",
+      "page": 1
+    },
+    {
+      "column": "name_of_church",
+      "text": "Whitney Community Church",
+      "page": 2
+    },
+    {
+      "column": "street_address",
+      "text": "Main St.",
+      "page": 1
+    },
+    {
+      "column": "denomination",
+      "text": "Methodist Episcopal South",
+      "page": 1
+    },
+    {
+      "column": "date_organized",
+      "text": "1888 or 1889",
+      "page": 1
+    },
+    {
+      "column": "date_of_lapse",
+      "text": "no lapse",
+      "page": 1
+    },
+    {
+      "column": "previous_buildings",
+      "text": "1st. Building of wood erected in\n1889, 2nd and present building erected 1908. First services\nheld in schoolhouse ca. 150 yards south of present bldg.",
+      "page": 1
+    },
+    {
+      "column": "date_present_building_dedicated_consecrated",
+      "text": "1910",
+      "page": 1
+    },
+    {
+      "column": "date_rebuilt",
+      "text": "Rebuilt 1908",
+      "page": 1
+    },
+    {
+      "column": "seating_capacity",
+      "text": "Seats 500.",
+      "page": 1
+    },
+    {
+      "column": "building_notes",
+      "text": "A rectangular brick church\n[inserted: See sup. + suggestions]\npediment and portice with colonnade with Ionic columns.\nSquare belfry (and bell) on gable. Pointed arched stain glass\nwindows with wood mullions. Pointed arched doors.",
+      "page": 1
+    },
+    {
+      "column": "first_clergy",
+      "text": "Rev. E. L. Archer",
+      "page": 1
+    },
+    {
+      "column": "first_clergy_tenure",
+      "text": "1889-",
+      "page": 1
+    },
+    {
+      "column": "first_clergy_education",
+      "text": "unknown.",
+      "page": 1
+    },
+    {
+      "column": "current_clergy",
+      "text": "Rev. J. D. Kilgore",
+      "page": 1
+    },
+    {
+      "column": "current_clergy_address",
+      "text": "Whitney, S.C.",
+      "page": 1
+    },
+    {
+      "column": "record_condition",
+      "text": "Good (X)",
+      "page": 2
+    },
+    {
+      "column": "founding_info",
+      "text": "Organized 1888 by residents of the mill village that had come into\nexistence at the building of the Whitney Manufacturing Company's plant.",
+      "page": 3
+    },
+    {
+      "column": "property_value",
+      "text": "Value $35,000.00",
+      "page": 2
+    },
+    {
+      "column": "charter_membership",
+      "text": "charter members = 19",
+      "page": 1
+    },
+    {
+      "column": "notes",
+      "text": "This is\na union church used by Baptists on alternating Sundays.\nThe methodist and Baptist now have separate Sunday\nSchools, was union until ca 1923.",
+      "page": 2
+    },
+    {
+      "column": "clerk_marks",
+      "text": "X",
+      "page": 1
+    },
+    {
+      "column": "building_notes",
+      "text": " No inscriptions",
+      "page": 1
+    },
+    {
+      "column": "present_membership",
+      "text": "Present membership = 176",
+      "page": 1
+    },
+    {
+      "column": "mill_connection",
+      "text": "The church lot and\nbuilding donated by Whitney Mfg. Co. also the two parsonages",
+      "page": 2
+    },
+    {
+      "column": "mill_connection",
+      "text": "Parsonage furnished by Whitney\nMfg. Co.",
+      "page": 2
+    },
+    {
+      "column": "founding_info",
+      "text": "The first settled clergyman was the Rev. E.L. Archer, 1889. Services at\nfirst were held in a schoolhouse, about 150 yds. North of the present building.",
+      "page": 3
+    },
+    {
+      "column": "mill_connection",
+      "text": "About 1908 Mr. John B. Cleveland, then President of the Mill, co-operated\nwith the members of the Baptist, Presbyterian and Methodist Churches in the\nerection of the present building used for church purposes, the mill bearing\nby far the greater cost of the building.",
+      "page": 6
+    },
+    {
+      "column": "mill_connection",
+      "text": "The out-\nside of the building has been repaired and painted through courtesy of the\nWhitney Manufacturing Company. The same arrangement has taken care of the\nparsonages-the churches taking care of the interior and the Mill the outsid",
+      "page": 6
+    },
+    {
+      "column": "building_notes",
+      "text": "Size Church 50 X 65",
+      "page": 2
+    },
+    {
+      "column": "building_notes",
+      "text": "No cemetery. Size lot 100 X 150",
+      "page": 2
+    }
+  ],
+  "row": {
+    "workers_last_name": "Taylor",
+    "workers_first_name": "Jean T.",
+    "county": "Spartanburg",
+    "city_or_town": "Whitney Mill Village",
+    "name_of_church": "Whitney Community Church",
+    "street_address": "Main St.",
+    "denomination": "Methodist Episcopal South",
+    "date_organized": "1888 or 1889",
+    "date_of_lapse": "no lapse",
+    "previous_buildings": "1st. Building of wood erected in 1889. First services held in schoolhouse ca. 150 yards south of present bldg.",
+    "date_present_building_dedicated_consecrated": "1910",
+    "date_rebuilt": "1908",
+    "seating_capacity": "500",
+    "building_notes": "A rectangular brick church pediment and portice with colonnade with Ionic columns. Square belfry (and bell) on gable. Pointed arched stain glass windows with wood mullions. Pointed arched doors.",
+    "first_clergy": "Rev. E. L. Archer",
+    "first_clergy_tenure": "1889-",
+    "first_clergy_education": "unknown",
+    "current_clergy": "Rev. J. D. Kilgore",
+    "current_clergy_tenure_start": "",
+    "current_clergy_address": "Whitney, S.C.",
+    "current_clergy_education": "",
+    "record_condition": "Good",
+    "founding_info": "Organized 1888 by residents of the mill village that had come into existence at the building of the Whitney Manufacturing Company's plant.",
+    "property_value": "$35,000.00",
+    "charter_membership": "19",
+    "present_membership": "176",
+    "budget": "",
+    "mill_connection": "Parsonage furnished by Whitney Mfg. Co. The church lot and building donated by Whitney Mfg. Co. also the two parsonages",
+    "notes": "This is a union church used by Baptists on alternating Sundays. The methodist and Baptist now have separate Sunday Schools, was union until ca 1923.",
+    "clerk_marks": "X",
+    "source_image": "sc_spartanburg_001"
+  }
+}

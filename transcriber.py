@@ -1,6 +1,7 @@
 """Transcription of WPA church archive entries with Google Gemini (step 3)."""
 import json
 import os
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -21,8 +22,8 @@ SUPPORTED_MIME = {
     ".webp": "image/webp",
 }
 
-TRANSCRIPTION_PROMPT = """You are a historical research assistant transcribing Church Records Forms from the 1936 Works Progress Administration's Inventory of Church Archives.: a printed form that one WPA worker filled in by hand. 
-Transcribe all text on the page, including printed and handwritten text. The images that follow are consecutive pages of ONE record, in order, page 1 first.
+TRANSCRIPTION_PROMPT = """You are a historical research assistant transcribing Church Records Forms from the 1936 Works Progress Administration's Inventory of Church Archives: a printed form that one WPA worker filled in by hand.
+Transcribe all text on the page, including printed and handwritten text. The image that follows is page {number} of {total} of ONE record. Transcribe only this page.
 
 Rules:
 - Transcribe verbatim. Do NOT correct spelling, grammar, punctuation, or capitalization.
@@ -46,8 +47,18 @@ def _mime_for(path: Path) -> str:
         raise ValueError(f"Unsupported image type: {path.name}. Convert it to JPEG or PNG.")
 
 
+def _page_number(path: Path) -> int:
+    """The page number in a file name such as sc_spartanburg_001-3.jpg, which is 3."""
+    m = re.search(r"-(\d+)\.[A-Za-z]+$", path.name)
+    return int(m.group(1)) if m else 0
+
+
 def transcribe_entry(page_paths: list[Path], raw_dir: Path, entry_id: str) -> Path:
-    """Transcribe the pages of one entry and save the raw output to raw_dir.
+    """Transcribe each page of one entry separately and save the joined output to raw_dir.
+
+    Every page gets its own request, so no page is dropped. The pages are joined in
+    order, each under a "=== PAGE n ===" header, which the tags and the Editing
+    screen use to show the whole record in one text.
 
     Returns the path of the saved raw .txt file.
     """
@@ -57,26 +68,30 @@ def transcribe_entry(page_paths: list[Path], raw_dir: Path, entry_id: str) -> Pa
 
     client = genai.Client(api_key=api_key)
 
-    parts = [
-        types.Part.from_bytes(data=page.read_bytes(), mime_type=_mime_for(page))
-        for page in page_paths
-    ]
-    parts.append(TRANSCRIPTION_PROMPT)
+    pages = sorted(page_paths, key=_page_number)
+    sections = []
+    for page in pages:
+        number = _page_number(page)
+        response = client.models.generate_content(
+            model=MODEL_NAME,
+            contents=[
+                types.Part.from_bytes(data=page.read_bytes(), mime_type=_mime_for(page)),
+                TRANSCRIPTION_PROMPT.format(number=number, total=len(pages)),
+            ],
+            config=types.GenerateContentConfig(temperature=0),
+        )
+        page_text = response.text
+        if not page_text or not page_text.strip():
+            raise RuntimeError(f"Gemini returned no text for page {number} of entry {entry_id}.")
+        sections.append(f"=== PAGE {number} ===\n{page_text.strip()}")
 
-    response = client.models.generate_content(
-        model=MODEL_NAME,
-        contents=parts,
-        config=types.GenerateContentConfig(temperature=0),
-    )
-    text = response.text
-    if not text or not text.strip():
-        raise RuntimeError(f"Gemini returned no text for entry {entry_id}.")
+    text = "\n\n".join(sections) + "\n"
 
     timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     stem = f"{entry_id}_{timestamp}"
 
     raw_path = raw_dir / f"{stem}.txt"
-    raw_path.write_text(text, encoding="utf-8")  # saved exactly as returned
+    raw_path.write_text(text, encoding="utf-8")  # every page, in order, as Gemini returned it
 
     meta_path = raw_dir / f"{stem}.json"
     meta_path.write_text(
