@@ -1,0 +1,161 @@
+{
+  "entry_id": "sc_spartanburg_003",
+  "approved_utc": "20261214T161921Z",
+  "based_on_edited": "sc_spartanburg_003_20261214T160954Z.txt",
+  "spreadsheet_backup": "wpa_transcription_app_20261214T161921Z.csv",
+  "tags": [
+    {
+      "column": "workers_last_name",
+      "text": "Lena A. Lanning",
+      "page": 1
+    },
+    {
+      "column": "workers_first_name",
+      "text": "Lena A. Lanning",
+      "page": 1
+    },
+    {
+      "column": "county",
+      "text": "Spartanburg",
+      "page": 1
+    },
+    {
+      "column": "city_or_town",
+      "text": "Arkwright Mill Village",
+      "page": 1
+    },
+    {
+      "column": "name_of_church",
+      "text": "Arkwright Baptist",
+      "page": 1
+    },
+    {
+      "column": "street_address",
+      "text": "Not on street",
+      "page": 1
+    },
+    {
+      "column": "denomination",
+      "text": "Southern Baptist Convention",
+      "page": 1
+    },
+    {
+      "column": "date_organized",
+      "text": "1898",
+      "page": 1
+    },
+    {
+      "column": "date_of_lapse",
+      "text": "No lapse",
+      "page": 1
+    },
+    {
+      "column": "date_present_building_dedicated_consecrated",
+      "text": "1898",
+      "page": 1
+    },
+    {
+      "column": "seating_capacity",
+      "text": "400",
+      "page": 1
+    },
+    {
+      "column": "building_notes",
+      "text": "A rectangular, white\n[inserted: See sup. + suggestions] frame building, bell tower with bell, square plain\nglass windows, cement steps leading up to double door\nentrances, no vestibule, ceiled walls, [see no. 15]",
+      "page": 1
+    },
+    {
+      "column": "first_clergy",
+      "text": "Rev. D. P. Montgomery",
+      "page": 1
+    },
+    {
+      "column": "first_clergy_tenure",
+      "text": "1898 - 1899",
+      "page": 1
+    },
+    {
+      "column": "first_clergy_education",
+      "text": "Unknown, resigned to enter Baptist Seminary\nLouisville, Ky.",
+      "page": 1
+    },
+    {
+      "column": "current_clergy",
+      "text": "Rev. W. E. Pettit",
+      "page": 1
+    },
+    {
+      "column": "current_clergy_address",
+      "text": "Arkwright, S. C.",
+      "page": 1
+    },
+    {
+      "column": "record_condition",
+      "text": "Good (X)",
+      "page": 2
+    },
+    {
+      "column": "founding_info",
+      "text": "Church\norganized by Rev. D. P. Montgomery in a mill dwelling house\non Railroad St. Arkwright with 13 charter members. Green St. Baptist\nChurch and the First Baptist Church of Spartanburg contributed\nfunds in the building of the church. 1st deacons: Frank Williams,\nR. C. Rollins. Mr. W. W. Holloway was 1st. Sunday School Supt.. Church lot\ndonated by Mrs. Louise N. Bomar, (now deceased) formerly a large\nlandowner of this community.",
+      "page": 2
+    },
+    {
+      "column": "property_value",
+      "text": "Value of church houses and ground\n$5000, value of pastor's home $3000, total value of all property $8000.",
+      "page": 2
+    },
+    {
+      "column": "charter_membership",
+      "text": "13",
+      "page": 1
+    },
+    {
+      "column": "present_membership",
+      "text": "306",
+      "page": 1
+    },
+    {
+      "column": "mill_connection",
+      "text": "Arkwright Mill Village",
+      "page": 1
+    },
+    {
+      "column": "building_notes",
+      "text": "plain\nwooden seats, woodwork of doors, pulpit stands, and\nseats, walnut color. Sizes of lot ca. 150 x 250; size of\nbldg. ca. 60 x 90",
+      "page": 2
+    }
+  ],
+  "row": {
+    "workers_last_name": "Lanning",
+    "workers_first_name": "Lena A.",
+    "county": "Spartanburg",
+    "city_or_town": "Arkwright Mill Village",
+    "name_of_church": "Arkwright Baptist",
+    "street_address": "Not on street",
+    "denomination": "Southern Baptist Convention",
+    "date_organized": "1898",
+    "date_of_lapse": "No lapse",
+    "previous_buildings": "No previous building. First services held in a mill owned dwelling house",
+    "date_present_building_dedicated_consecrated": "1898",
+    "date_rebuilt": "1898",
+    "seating_capacity": "400",
+    "building_notes": "A rectangular, white frame building, bell tower with bell, square plain glass windows, cement steps leading up to double door entrances, no vestibule, ceiled walls, plain wooden seats, woodwork of doors, pulpit stands, and seats, walnut color. Sizes of lot ca. 150 x 250; size of bldg. ca. 60 x 90",
+    "first_clergy": "Rev. D. P. Montgomery",
+    "first_clergy_tenure": "1898 - 1899",
+    "first_clergy_education": "Unknown, resigned to enter Baptist Seminary Louisville, Ky.",
+    "current_clergy": "Rev. W. E. Pettit",
+    "current_clergy_tenure_start": "",
+    "current_clergy_address": "Arkwright, S. C.",
+    "current_clergy_education": "",
+    "record_condition": "Good",
+    "founding_info": "Church organized by Rev. D. P. Montgomery in a mill dwelling house on Railroad St. Arkwright with 13 charter members. Green St. Baptist Church and the First Baptist Church of Spartanburg contributed funds in the building of the church. 1st deacons: Frank Williams, R. C. Rollins. Mr. W. W. Holloway was 1st. Sunday School Supt.. Church lot donated by Mrs. Louise N. Bomar, (now deceased) formerly a large landowner of this community.",
+    "property_value": "Value of church houses and ground $5000, value of pastor's home $3000, total value of all property $8000.",
+    "charter_membership": "13",
+    "present_membership": "306",
+    "budget": "",
+    "mill_connection": "Arkwright Mill Village",
+    "notes": "",
+    "clerk_marks": "",
+    "source_image": "sc_spartanburg_003"
+  }
+}

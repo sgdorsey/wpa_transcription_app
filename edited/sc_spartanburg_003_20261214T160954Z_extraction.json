@@ -1,0 +1,306 @@
+{
+  "based_on_edited": "sc_spartanburg_003_20261214T160954Z.txt",
+  "model": "gemini-3.5-flash-lite",
+  "fields": {
+    "workers_last_name": {
+      "value": "Lanning",
+      "source_quote": "Lena A. Lanning",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 94,
+      "end": 109,
+      "status": "ok"
+    },
+    "workers_first_name": {
+      "value": "Lena A.",
+      "source_quote": "Lena A. Lanning",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 94,
+      "end": 109,
+      "status": "ok"
+    },
+    "county": {
+      "value": "Spartanburg",
+      "source_quote": "Spartanburg",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 331,
+      "end": 342,
+      "status": "ok"
+    },
+    "city_or_town": {
+      "value": "Arkwright Mill Village",
+      "source_quote": "Arkwright Mill Village",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 356,
+      "end": 378,
+      "status": "ok"
+    },
+    "name_of_church": {
+      "value": "Arkwright Baptist",
+      "source_quote": "Arkwright Baptist",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 397,
+      "end": 414,
+      "status": "ok"
+    },
+    "street_address": {
+      "value": "Not on street",
+      "source_quote": "Not on street",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 430,
+      "end": 443,
+      "status": "ok"
+    },
+    "denomination": {
+      "value": "Southern Baptist Convention",
+      "source_quote": "Southern Baptist Convention",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 496,
+      "end": 523,
+      "status": "ok"
+    },
+    "date_organized": {
+      "value": "1898",
+      "source_quote": "1898",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 539,
+      "end": 543,
+      "status": "ok"
+    },
+    "date_of_lapse": {
+      "value": "No lapse",
+      "source_quote": "No lapse",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 577,
+      "end": 585,
+      "status": "ok"
+    },
+    "previous_buildings": {
+      "value": "No previous building. First services held in a mill owned dwelling house",
+      "source_quote": "No previous building. First\reservices held in a mill owned dwelling house",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "quote_not_found"
+    },
+    "date_present_building_dedicated_consecrated": {
+      "value": "1898",
+      "source_quote": "1898",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 539,
+      "end": 543,
+      "status": "ok"
+    },
+    "date_rebuilt": {
+      "value": "1898",
+      "source_quote": "Built 1898",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "quote_not_found"
+    },
+    "seating_capacity": {
+      "value": "400",
+      "source_quote": "400",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 1139,
+      "end": 1142,
+      "status": "ok"
+    },
+    "building_notes": {
+      "value": "A rectangular, white frame building, bell tower with bell, square plain glass windows, cement steps leading up to double door entrances, no vestibule, ceiled walls, plain wooden seats, woodwork of doors, pulpit stands, and seats, walnut color. Sizes of lot ca. 150 x 250; size of bldg. ca. 60 x 90",
+      "source_quote": "A rectangular, white\n[inserted: See sup. + suggestions] frame building, bell tower with bell, square plain\nglass windows, cement steps leading up to double door\nentrances, no vestibule, ceiled walls, [see no. 15]",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 915,
+      "end": 1127,
+      "status": "ok"
+    },
+    "first_clergy": {
+      "value": "Rev. D. P. Montgomery",
+      "source_quote": "Rev. D. P. Montgomery",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 1171,
+      "end": 1192,
+      "status": "ok"
+    },
+    "first_clergy_tenure": {
+      "value": "1898 - 1899",
+      "source_quote": "1898 - 1899",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 1200,
+      "end": 1211,
+      "status": "ok"
+    },
+    "first_clergy_education": {
+      "value": "Unknown, resigned to enter Baptist Seminary Louisville, Ky.",
+      "source_quote": "Unknown, resigned to enter Baptist Seminary\nLouisville, Ky.",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 1235,
+      "end": 1294,
+      "status": "ok"
+    },
+    "current_clergy": {
+      "value": "Rev. W. E. Pettit",
+      "source_quote": "Rev. W. E. Pettit",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 444,
+      "end": 461,
+      "status": "ok"
+    },
+    "current_clergy_tenure_start": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "current_clergy_address": {
+      "value": "Arkwright, S. C.",
+      "source_quote": "Arkwright, S. C.",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 463,
+      "end": 479,
+      "status": "ok"
+    },
+    "current_clergy_education": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "record_condition": {
+      "value": "Good",
+      "source_quote": "Good (X)",
+      "page": 2,
+      "confidence": "high",
+      "note": "",
+      "start": 3016,
+      "end": 3024,
+      "status": "ok"
+    },
+    "founding_info": {
+      "value": "Church organized by Rev. D. P. Montgomery in a mill dwelling house on Railroad St. Arkwright with 13 charter members. Green St. Baptist Church and the First Baptist Church of Spartanburg contributed funds in the building of the church. 1st deacons: Frank Williams, R. C. Rollins. Mr. W. W. Holloway was 1st. Sunday School Supt.. Church lot donated by Mrs. Louise N. Bomar, (now deceased) formerly a large landowner of this community.",
+      "source_quote": "Church\norganized by Rev. D. P. Montgomery in a mill dwelling house\non Railroad St. Arkwright with 13 charter members. Green St. Baptist\nChurch and the First Baptist Church of Spartanburg contributed\nfunds in the building of the church. 1st deacons: Frank Williams,\nR. C. Rollins. Mr. W. W. Holloway was 1st. Sunday School Supt.. Church lot\ndonated by Mrs. Louise N. Bomar, (now deceased) formerly a large\nlandowner of this community.",
+      "page": 2,
+      "confidence": "high",
+      "note": "",
+      "start": 3146,
+      "end": 3579,
+      "status": "ok"
+    },
+    "property_value": {
+      "value": "Value of church houses and ground $5000, value of pastor's home $3000, total value of all property $8000.",
+      "source_quote": "Value of church houses and ground\n$5000, value of pastor's home $3000, total value of all property $8000.",
+      "page": 2,
+      "confidence": "high",
+      "note": "",
+      "start": 2852,
+      "end": 2957,
+      "status": "ok"
+    },
+    "charter_membership": {
+      "value": "13",
+      "source_quote": "13",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 1670,
+      "end": 1672,
+      "status": "ok"
+    },
+    "present_membership": {
+      "value": "306",
+      "source_quote": "306",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 1801,
+      "end": 1804,
+      "status": "ok"
+    },
+    "budget": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "mill_connection": {
+      "value": "Arkwright Mill Village",
+      "source_quote": "Arkwright Mill Village",
+      "page": 1,
+      "confidence": "high",
+      "note": "",
+      "start": 356,
+      "end": 378,
+      "status": "ok"
+    },
+    "notes": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    },
+    "clerk_marks": {
+      "value": null,
+      "source_quote": null,
+      "page": null,
+      "confidence": "high",
+      "note": "",
+      "start": null,
+      "end": null,
+      "status": "no_value"
+    }
+  }
+}

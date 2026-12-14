@@ -1,0 +1,220 @@
+{
+  "tags": [
+    {
+      "id": "aea5fe9d",
+      "column": "workers_last_name",
+      "start": 94,
+      "end": 109,
+      "text": "Lena A. Lanning",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "0407fd1c",
+      "column": "workers_first_name",
+      "start": 94,
+      "end": 109,
+      "text": "Lena A. Lanning",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "5db4a5d3",
+      "column": "county",
+      "start": 331,
+      "end": 342,
+      "text": "Spartanburg",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "b68d7458",
+      "column": "city_or_town",
+      "start": 356,
+      "end": 378,
+      "text": "Arkwright Mill Village",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "a400b9d4",
+      "column": "name_of_church",
+      "start": 397,
+      "end": 414,
+      "text": "Arkwright Baptist",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "11c43d34",
+      "column": "street_address",
+      "start": 430,
+      "end": 443,
+      "text": "Not on street",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "2a22eaa9",
+      "column": "denomination",
+      "start": 496,
+      "end": 523,
+      "text": "Southern Baptist Convention",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "a6144464",
+      "column": "date_organized",
+      "start": 539,
+      "end": 543,
+      "text": "1898",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "50210635",
+      "column": "date_of_lapse",
+      "start": 577,
+      "end": 585,
+      "text": "No lapse",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "9926ddce",
+      "column": "date_present_building_dedicated_consecrated",
+      "start": 539,
+      "end": 543,
+      "text": "1898",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "2b6207c6",
+      "column": "seating_capacity",
+      "start": 1139,
+      "end": 1142,
+      "text": "400",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "4002ec82",
+      "column": "building_notes",
+      "start": 915,
+      "end": 1127,
+      "text": "A rectangular, white\n[inserted: See sup. + suggestions] frame building, bell tower with bell, square plain\nglass windows, cement steps leading up to double door\nentrances, no vestibule, ceiled walls, [see no. 15]",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "ab87a86a",
+      "column": "first_clergy",
+      "start": 1171,
+      "end": 1192,
+      "text": "Rev. D. P. Montgomery",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "c5ffd775",
+      "column": "first_clergy_tenure",
+      "start": 1200,
+      "end": 1211,
+      "text": "1898 - 1899",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "4ccdfee4",
+      "column": "first_clergy_education",
+      "start": 1235,
+      "end": 1294,
+      "text": "Unknown, resigned to enter Baptist Seminary\nLouisville, Ky.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "7bf86285",
+      "column": "current_clergy",
+      "start": 444,
+      "end": 461,
+      "text": "Rev. W. E. Pettit",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "47a85de5",
+      "column": "current_clergy_address",
+      "start": 463,
+      "end": 479,
+      "text": "Arkwright, S. C.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "617804ec",
+      "column": "record_condition",
+      "start": 3016,
+      "end": 3024,
+      "text": "Good (X)",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "d3205b5f",
+      "column": "founding_info",
+      "start": 3146,
+      "end": 3579,
+      "text": "Church\norganized by Rev. D. P. Montgomery in a mill dwelling house\non Railroad St. Arkwright with 13 charter members. Green St. Baptist\nChurch and the First Baptist Church of Spartanburg contributed\nfunds in the building of the church. 1st deacons: Frank Williams,\nR. C. Rollins. Mr. W. W. Holloway was 1st. Sunday School Supt.. Church lot\ndonated by Mrs. Louise N. Bomar, (now deceased) formerly a large\nlandowner of this community.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "3e034bcd",
+      "column": "property_value",
+      "start": 2852,
+      "end": 2957,
+      "text": "Value of church houses and ground\n$5000, value of pastor's home $3000, total value of all property $8000.",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "38e0b1fd",
+      "column": "charter_membership",
+      "start": 1670,
+      "end": 1672,
+      "text": "13",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "d09e4114",
+      "column": "present_membership",
+      "start": 1801,
+      "end": 1804,
+      "text": "306",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "2a1146f8",
+      "column": "mill_connection",
+      "start": 356,
+      "end": 378,
+      "text": "Arkwright Mill Village",
+      "origin": "model",
+      "missing": false
+    },
+    {
+      "id": "dfebc093",
+      "column": "building_notes",
+      "start": 2719,
+      "end": 2851,
+      "text": "plain\nwooden seats, woodwork of doors, pulpit stands, and\nseats, walnut color. Sizes of lot ca. 150 x 250; size of\nbldg. ca. 60 x 90",
+      "origin": "manual",
+      "missing": false
+    }
+  ]
+}
